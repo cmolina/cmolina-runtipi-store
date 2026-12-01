@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "rustorizer",
+      "image": "ghcr.io/cmolina/rustorizer:v0.0.1",
+      "isMain": true,
+      "internalPort": 8080,
+      "environment": [
+        {
+          "key": "VECTOR_API_BIND",
+          "value": "0.0.0.0:8080"
+        }
+      ]
+    }
+  ]
+}
