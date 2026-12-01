@@ -13,7 +13,7 @@
   "website": "https://github.com/dqev/rustorizer",
   "exposable": true,
   "force_expose": false,
-  "supported_architectures": ["amd64"],
+  "supported_architectures": ["amd64", "arm64"],
   "form_fields": [],
   "dynamic_config": true,
   "min_tipi_version": "v4.0.0",

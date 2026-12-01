@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "rustorizer",
-      "image": "camolin3/rustorizer:0.0.1",
+      "image": "ghcr.io/cmolina/rustorizer:v0.0.1",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
