@@ -1,0 +1,22 @@
+{
+  "name": "Rustorizer",
+  "id": "rustorizer",
+  "available": true,
+  "short_desc": "Turn raster images (PNG, JPG) into clean, editable SVG vector art",
+  "author": "dqev",
+  "port": 8093,
+  "categories": ["photography"],
+  "description": "Rustorizer converts bitmap images into SVG vector art with a deterministic engine. It ships a browser studio, an HTTP API, and a CLI, so the same input and settings always produce the same output.",
+  "tipi_version": 1,
+  "version": "v0.0.1",
+  "source": "https://github.com/dqev/rustorizer",
+  "website": "https://github.com/dqev/rustorizer",
+  "exposable": true,
+  "force_expose": false,
+  "supported_architectures": ["amd64"],
+  "form_fields": [],
+  "dynamic_config": true,
+  "min_tipi_version": "v4.0.0",
+  "created_at": 1796083200000,
+  "updated_at": 1796083200000
+}

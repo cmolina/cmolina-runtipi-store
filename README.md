@@ -12,6 +12,7 @@ A curated collection of self-hosted applications for the [Runtipi](https://runti
 | <img src="apps/libation/metadata/logo.jpg" width="32" height="32"><br>**[Libation](https://github.com/rmcrackan/Libation)** | Free, open-source Audible audiobook manager — download, remove DRM, and truly own your audiobooks |
 | <img src="apps/openobserve/metadata/logo.jpg" width="32" height="32"><br>**[OpenObserve](https://github.com/openobserve/openobserve)** | Unified observability platform for logs, metrics, traces, and RUM — Parquet storage at 140x lower cost than Elasticsearch |
 | <img src="apps/portkey/metadata/logo.jpg" width="32" height="32"><br>**[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** | Open-source AI gateway for routing to 250+ LLMs with observability, caching, and rate limiting |
+| <img src="apps/rustorizer/metadata/logo.jpg" width="32" height="32"><br>**[Rustorizer](https://github.com/dqev/rustorizer)** | Turn raster images (PNG, JPG) into clean, editable SVG vector art, in the browser or over an HTTP API |
 
 ## Repository Structure
 
