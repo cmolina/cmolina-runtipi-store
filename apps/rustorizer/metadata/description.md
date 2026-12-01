@@ -13,7 +13,7 @@ The web studio runs in your browser, and the same engine is also exposed as an H
 
 ## Setup
 
-1. Open `http://<host>:8093/` — it opens the studio directly (`/docs` has the documentation).
+1. Open `http://<host>:8093/` — it opens the studio directly.
 2. Upload an image, pick a preset (or the no-overlap algorithm), and export.
 
 ### Example (curl)
