@@ -27,7 +27,7 @@
     },
     {
       "name": "airtrail",
-      "image": "johly/airtrail:v3.14.0",
+      "image": "johly/airtrail:v3.15.1",
       "isMain": true,
       "internalPort": 3000,
       "environment": [
@@ -39,7 +39,11 @@
         { "key": "UPLOAD_LOCATION", "value": "/app/uploads" },
         { "key": "BODY_SIZE_LIMIT", "value": "20M" },
         { "key": "PUID", "value": "${PUID}" },
-        { "key": "PGID", "value": "${PGID}" }
+        { "key": "PGID", "value": "${PGID}" },
+        { "key": "OAUTH_SYNC_PICTURE", "value": "${OAUTH_SYNC_PICTURE}" },
+        { "key": "OAUTH_ROLE_MAPPING_MODE", "value": "${OAUTH_ROLE_MAPPING_MODE}" },
+        { "key": "OAUTH_ROLE_CLAIM", "value": "${OAUTH_ROLE_CLAIM}" },
+        { "key": "OAUTH_ROLE_MAPPINGS", "value": "${OAUTH_ROLE_MAPPINGS}" }
       ],
       "volumes": [
         {
