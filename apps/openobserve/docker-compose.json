@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "openobserve",
-      "image": "openobserve/openobserve:v1.2.0",
+      "image": "openobserve/openobserve:v1.3.0",
       "isMain": true,
       "internalPort": 5080,
       "volumes": [
