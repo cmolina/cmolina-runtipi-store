@@ -11,7 +11,7 @@
   "version": "3.0.11",
   "source": "https://github.com/athuld/GoAndBypassCloudflare",
   "website": "https://github.com/athuld/GoAndBypassCloudflare",
-  "exposable": false,
+  "exposable": true,
   "no_gui": true,
   "supported_architectures": ["amd64", "arm64"],
   "dynamic_config": true,
