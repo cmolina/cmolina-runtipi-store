@@ -1,0 +1,21 @@
+{
+  "id": "goandbypasscloudflare",
+  "name": "GoAndBypassCloudflare",
+  "available": true,
+  "short_desc": "Drop-in FlareSolverr replacement: solves Cloudflare challenges in a pooled Camoufox browser",
+  "author": "athuld",
+  "port": 8667,
+  "categories": ["network", "security", "utilities"],
+  "description": "Cloudflare bypass service and drop-in replacement for FlareSolverr. It solves Cloudflare challenges in a reused pool of Camoufox browsers and exposes FlareSolverr's /v1 API, plus CloudflareBypassForScraping-compatible routes and request mirroring.",
+  "tipi_version": 1,
+  "version": "3.0.11",
+  "source": "https://github.com/athuld/GoAndBypassCloudflare",
+  "website": "https://github.com/athuld/GoAndBypassCloudflare",
+  "exposable": true,
+  "no_gui": true,
+  "supported_architectures": ["amd64", "arm64"],
+  "dynamic_config": true,
+  "min_tipi_version": "v4.0.0",
+  "created_at": 1798468767565,
+  "updated_at": 1798468767565
+}
