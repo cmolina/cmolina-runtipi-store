@@ -312,7 +312,17 @@ Download the app's official logo/icon and save it as `$REPO_DIR/add-<app-id>/app
 
 ---
 
-## Step 7: Run tests
+## Step 7: Update README.md
+
+Add the app to the `Available Apps` table in `README.md`, keeping alphabetical order:
+
+```markdown
+| <img src="apps/<app-id>/metadata/logo.jpg" width="32" height="32"><br>**[<App Name>](<source>)** | <short_desc> |
+```
+
+---
+
+## Step 8: Run tests
 
 ```bash
 cd $REPO_DIR/add-<app-id> && bun install && bun run test
@@ -332,7 +342,7 @@ If tests fail, read the error output carefully. Fix the issues and re-run. Commo
 
 ---
 
-## Step 8: Commit, push and create PR from worktree
+## Step 9: Commit, push and create PR from worktree
 
 Once tests pass, commit from the worktree:
 
@@ -346,7 +356,7 @@ export GIT_WORK_TREE=$REPO_DIR/add-<app-id>
 Then run all subsequent git commands normally.
 
 ```bash
-git add apps/<app-id>/
+git add apps/<app-id>/ README.md
 git commit --no-gpg-sign -m "Add <App Name> app - <short description>"
 git push -u origin add-<app-id>
 ```
@@ -371,13 +381,13 @@ mcp__github__create_pull_request({
 
 ## Rules
 
-- **NEVER** modify files outside `apps/<app-id>/`
+- **NEVER** modify files outside `apps/<app-id>/` except the app row in `README.md`
 - **NEVER** touch unrelated apps
 - **ALWAYS** consult the project's official self-host / Docker documentation before designing docker-compose.json — the upstream compose file and docs are authoritative over any assumptions about service architecture, security settings, ports, health checks, volumes, and optional services
 - `app-id` must be lowercase kebab-case
 - Always use explicit refspec when fetching (`+refs/heads/main:refs/remotes/origin/main`)
 - Always use `origin/main` as the base for worktrees (never `FETCH_HEAD`)
-- If git commands in the worktree fail with "must be run in a work tree", explicitly set `GIT_DIR` and `GIT_WORK_TREE` env vars (see Step 8 troubleshooting)
+- If git commands in the worktree fail with "must be run in a work tree", explicitly set `GIT_DIR` and `GIT_WORK_TREE` env vars (see Step 9 troubleshooting)
 - Always run tests before shipping PR
 - Never use `latest` as an image tag — always pin to exact version
 - **Docker image tag must be verified** — always check the actual Docker registry tag resolves before using it. The GitHub release tag (`v1.2.3`) and Docker image tag (`1.2.3`) can differ.
