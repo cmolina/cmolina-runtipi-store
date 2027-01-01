@@ -7,8 +7,8 @@
   "port": 8084,
   "categories": ["books", "media"],
   "description": "Shelfmark is a self-hosted web interface for discovering and downloading books and audiobooks from multiple sources. It aggregates web, torrent, usenet, and IRC sources into a unified search interface with metadata enrichment from Hardcover, Open Library, and Google Books. Supports multi-user request workflows, real-time download progress tracking, and integrations with Calibre, Calibre-Web, Grimmory, and Audiobookshelf.",
-  "tipi_version": 20,
-  "version": "v1.9.1",
+  "tipi_version": 21,
+  "version": "v1.9.2",
   "source": "https://github.com/calibrain/shelfmark",
   "website": "https://github.com/calibrain/shelfmark",
   "exposable": true,
@@ -58,10 +58,18 @@
       "env_variable": "SHELFMARK_API_KEY_READONLY",
       "required": false,
       "hint": "Optional read-only API key for dashboards and monitors. Grants GET /api/stats only. Leave empty to disable."
+    },
+    {
+      "type": "boolean",
+      "label": "Use Anna's Archive",
+      "env_variable": "AA_ENABLED",
+      "required": false,
+      "default": false,
+      "hint": "Disabled by default since v1.9.2. Turn on to enable Anna's Archive mirrors."
     }
   ],
   "dynamic_config": true,
   "min_tipi_version": "v4.0.0",
   "created_at": 1777651626000,
-  "updated_at": 1798167778305
+  "updated_at": 1798772717137
 }

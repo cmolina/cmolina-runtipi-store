@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "shelfmark",
-      "image": "ghcr.io/calibrain/shelfmark:v1.9.1",
+      "image": "ghcr.io/calibrain/shelfmark:v1.9.2",
       "isMain": true,
       "internalPort": 8084,
       "environment": [
@@ -15,7 +15,8 @@
         {"key": "INGEST_DIR", "value": "/books"},
         {"key": "DISABLE_LOCAL_AUTH", "value": "${DISABLE_LOCAL_AUTH}"},
         {"key": "SHELFMARK_API_KEY", "value": "${SHELFMARK_API_KEY}"},
-        {"key": "SHELFMARK_API_KEY_READONLY", "value": "${SHELFMARK_API_KEY_READONLY}"}
+        {"key": "SHELFMARK_API_KEY_READONLY", "value": "${SHELFMARK_API_KEY_READONLY}"},
+        {"key": "AA_ENABLED", "value": "${AA_ENABLED}"}
       ],
       "healthCheck": {
         "test": "curl -fsS http://127.0.0.1:8084/api/health",
